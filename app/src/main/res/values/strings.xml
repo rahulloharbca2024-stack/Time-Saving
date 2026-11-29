@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Time Saving</string>
+    <string name="accessibility_description">Detects when a time-limited app is opened so Time Saving can show its limit screen.</string>
+</resources>
